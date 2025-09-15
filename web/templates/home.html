@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReparaFácil</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fffdf7;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+    .navbar {
+      background-color: #ffc107;
+      padding: 0.5rem 1rem;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.3rem;
+      color: #ff6f00 !important;
+    }
+    .categoria-bar {
+      background-color: #ffecb3;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      padding: 0.5rem;
+      border-bottom: 1px solid #ffe082;
+    }
+    .categoria-item {
+      display: flex;
+      align-items: center;
+      font-weight: 500;
+      cursor: pointer;
+      color: #ff6f00;
+    }
+    .categoria-item:hover {
+      text-decoration: underline;
+    }
+    .pregunta-card {
+      border: 1px solid #f0f0f0;
+      border-radius: 0.7rem;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      background-color: white;
+    }
+    .estado-resuelta {
+      background-color: #ffd54f;
+      color: black;
+      font-size: 0.8rem;
+      font-weight: 500;
+      border-radius: 0.4rem;
+      padding: 0.3rem 0.5rem;
+    }
+    .estado-abierta {
+      background-color: #e0e0e0;
+      color: black;
+      font-size: 0.8rem;
+      font-weight: 500;
+      border-radius: 0.4rem;
+      padding: 0.3rem 0.5rem;
+    }
+    .badge-tag {
+      background-color: #f5f5f5;
+      color: #333;
+      border-radius: 0.3rem;
+      margin-right: 0.3rem;
+      font-size: 0.75rem;
+      padding: 0.2rem 0.4rem;
+    }
+    .btn-pregunta {
+      background-color: #ff9800;
+      color: white;
+      font-weight: 600;
+      border-radius: 2rem;
+      border: none;
+      padding: 0.6rem 1.2rem;
+    }
+    .sidebar {
+      padding-left: 1rem;
+    }
+    .anuncio {
+      background-color: #ffcc80;
+      border-radius: 0.6rem;
+      height: 120px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+    .top-usuario {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+    }
+    .top-usuario img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      margin-right: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">🔧 ReparaFácil</a>
+      <form class="d-flex mx-auto" style="max-width: 300px;">
+        <input class="form-control me-2" type="search" placeholder="Buscar">
+      </form>
+      <div>
+        <a href="#" class="btn btn-outline-dark btn-sm me-2">Login</a>
+        <a href="#" class="btn btn-warning btn-sm">Login / Registro</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Categorías -->
+  <div class="categoria-bar">
+    <span class="categoria-item">📺 TV</span>
+    <span class="categoria-item">❄️ Refrigeración</span>
+    <span class="categoria-item">🔊 Audio</span>
+    <span class="categoria-item">🧺 Lavadoras</span>
+    <span class="categoria-item">🔧 Otros</span>
+  </div>
+
+  <!-- Contenido -->
+  <div class="container my-4">
+    <div class="row">
+      <!-- Preguntas -->
+      <div class="col-lg-8">
+        <h4 class="mb-3 fw-bold">Últimas preguntas</h4>
+
+        <div class="pregunta-card">
+          <div class="d-flex justify-content-between">
+            <h5 class="fw-bold">El televisor no enciende</h5>
+            <span class="estado-resuelta">Resuelta</span>
+          </div>
+          <p class="text-muted mb-1">Cuando presiono el botón de encendido del televisor, este no responde.</p>
+          <div class="mb-2">
+            <span class="badge-tag">TV</span>
+            <span class="badge-tag">Encendido</span>
+            <span class="badge-tag">Monitor</span>
+          </div>
+          <small class="text-muted">2 respuestas</small>
+        </div>
+
+        <div class="pregunta-card">
+          <div class="d-flex justify-content-between">
+            <h5 class="fw-bold">La nevera hace mucho hielo</h5>
+            <span class="estado-abierta">Abierta</span>
+          </div>
+          <p class="text-muted mb-1">Es encandurar conoclecí apóe o resensas</p>
+          <div class="mb-2">
+            <span class="badge-tag">Refrigeración</span>
+            <span class="badge-tag">Hielo</span>
+            <span class="badge-tag">Filtro</span>
+          </div>
+          <small class="text-muted">5 respuestas</small>
+        </div>
+
+        <div class="pregunta-card">
+          <div class="d-flex justify-content-between">
+            <h5 class="fw-bold">El microondas no calienta</h5>
+            <span class="estado-resuelta">Resuelta</span>
+          </div>
+          <p class="text-muted mb-1">Es encandurar cómo desagua</p>
+          <div class="mb-2">
+            <span class="badge-tag">Reparación</span>
+            <span class="badge-tag">Calentamiento</span>
+          </div>
+          <small class="text-muted">3 respuestas</small>
+        </div>
+
+        <button class="btn btn-pregunta mt-3">Hacer pregunta</button>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-lg-4 sidebar">
+        <div class="anuncio">
+          <span>📢 Anuncio patrocinado</span>
+        </div>
+        <h5 class="fw-bold">Top usuarios</h5>
+
+        <div class="top-usuario">
+          <div class="d-flex align-items-center">
+            <img src="https://i.pravatar.cc/30?img=1">
+            <span>Maria</span>
+          </div>
+          <span>1,450</span>
+        </div>
+        <div class="top-usuario">
+          <div class="d-flex align-items-center">
+            <img src="https://i.pravatar.cc/30?img=2">
+            <span>Carlos</span>
+          </div>
+          <span>1,250</span>
+        </div>
+        <div class="top-usuario">
+          <div class="d-flex align-items-center">
+            <img src="https://i.pravatar.cc/30?img=3">
+            <span>Laura</span>
+          </div>
+          <span>1,100</span>
+        </div>
+        <div class="top-usuario">
+          <div class="d-flex align-items-center">
+            <img src="https://i.pravatar.cc/30?img=4">
+            <span>Juan</span>
+          </div>
+          <span>975</span>
+        </div>
+        <div class="top-usuario">
+          <div class="d-flex align-items-center">
+            <img src="https://i.pravatar.cc/30?img=5">
+            <span>Ellána</span>
+          </div>
+          <span>875</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
